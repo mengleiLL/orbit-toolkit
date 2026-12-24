@@ -1,0 +1,32 @@
+{
+  "name": "orbit-toolkit",
+  "productName": "Orbit Toolkit",
+  "version": "1.2.0",
+  "description": "Orbit 工具箱 — 面向 Windows 10/11 的现代风系统维护与磁盘管理工具集",
+  "main": "electron/main.cjs",
+  "author": "Orbit Toolkit",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dev:renderer": "vite",
+    "build:renderer": "vite build",
+    "start": "electron .",
+    "preview:linux": "npm run build:renderer && electron . --no-sandbox",
+    "package:win": "node scripts/package-win.cjs",
+    "package:setup": "node scripts/package-installer.cjs",
+    "test:smoke": "node scripts/smoke-test.cjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "33.4.11",
+    "playwright-core": "^1.49.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}
