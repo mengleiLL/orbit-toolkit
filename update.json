@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "url": "https://aka.doubaocdn.com/s/JhQQQD2nRu",
+  "notes": "Orbit 工具箱 1.2.0：修复管理员身份重启闪退；新增硬件监控、内存加速、系统优化中心；驱动管理支持显卡官方入口/备份回滚/安装前还原点；启动项开机影响评分；设置项迁移与默认 GitHub 更新源。",
+  "sha256": "62eb028a5af13e09456ee8b9f5bac09469361efdeae1fabb24cc3eda89cd11a4",
+  "size": 115324468,
+  "date": "2026-12-24"
+}

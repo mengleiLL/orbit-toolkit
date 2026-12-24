@@ -1,0 +1,25 @@
+name: Import source snapshot
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/import-source.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and unpack source snapshot
+        run: |
+          curl -L --retry 3 -o /tmp/source.zip "https://aka.doubaocdn.com/s/R2osYK0Nul"
+          unzip -o /tmp/source.zip -d .
+          rm -f .github/workflows/import-source.yml
+      - name: Commit source tree
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore: import Orbit Toolkit 1.2.0 source snapshot" || echo "nothing to commit"
+          git push
